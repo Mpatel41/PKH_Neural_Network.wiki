@@ -8,11 +8,13 @@ The microenvironment plays an important role in tumor development and can influe
 Sources: https://www.mdpi.com/1420-3049/24/1/9
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7751482/#:~:text=Tumor%2Dassociated%20macrophages%20(TAMs)%20are%20macrophages%20that%20participate%20in,and%20drug%20resistance%20(5).
 
-**Context **
+**Context**
+
 We want to know how well an MEV can ‘localize’ repolarized macrophages to a tumor region by looking at the data. A machine learning model could be used to predict overlap of macrophages in tumor regions. This project is meant to create that machine learning model in python to be used to analyze the data and determine the effectiveness of MEV.
 
 
-**Goals **
+**Goals**
+
 - Incorporate machine learning techniques to predict the overlap of inflammatory macrophages (M1) with a tumor region.
 - Divide data using training and test sets
 - Provide code or Jupyter notebook for the machine learning techniques used. 
@@ -20,10 +22,12 @@ We want to know how well an MEV can ‘localize’ repolarized macrophages to a 
 - Use these input features from the data: MEV Placement, size, tumor placement, size, macrophage migration rates, etc.
 
 
-**Non - Goals **
+**Non - Goals**
+
 - Don’t worry about the first two columns of the diffusion_example_2d file
 
-**Proposed Solutions **
+**Proposed Solutions**
+
 In this Neural Network project we are seeking to create a model that will predict the overlap of M1 macrophage with a tumor region. 
 
 <img width="397" alt="Screenshot 2024-03-13 at 3 22 05 PM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/208c10e1-f0e7-4195-a958-8d46c8d64ed7">
@@ -46,7 +50,7 @@ g. Deff membrane – Output
 5. To evaluate the results of the model, we will calculate F1 scores and see how well the model performs in predicting the M1 tumor overlap. 
 
 
-**Milestones **
+**Milestones**
 
 <img width="397" alt="Screenshot 2024-03-13 at 3 22 47 PM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/8c70dec4-7c84-4f5d-92a1-bc8a90de2490">
 
