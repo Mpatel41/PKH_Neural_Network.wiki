@@ -1,7 +1,7 @@
 **Design Doc**
 
 
-**Overview **
+**Overview**
 
 The microenvironment plays an important role in tumor development and can influence outcomes. The tumor microenvironment includes an extracellular matrix, stromal cells, and immune cells which can affect the growth and spread of a tumor through immunosuppression or an anti-inflammatory response. Macrophages are frequently recruited to the tumor microenvironment and adopt a phenotype supportive of tumor growth. However, tumor-associated macrophages (TAM) are highly plastic and may adopt an anti-inflammatory or inflammatory phenotype that regulates the killing effect of T and KN cells on tumor cells. Macrophages exhibit two polar states: M1 type and M2 type macrophages. M1 type macrophages can attract and activate immune cells, while M2 type can remove debris, help with injury repair, and promote angiogenesis and tumorigenesis. These are anti-inflammatory macrophages that support tumor development through the expression of cytokines that stimulate tumor cell proliferation and prevent an effective immune response against tumors. Most TAMs promote tumorigenesis. Targeting TAMs to re-polarize to M1 type may be an effective cancer treatment strategy that promotes tumor immunosuppression. 
 
