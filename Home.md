@@ -28,7 +28,7 @@ We want to know how well an MEV can ‘localize’ repolarized macrophages to a 
 
 - Don’t worry about the first two columns of the diffusion_example_2d file
 
-## **Proposed Solutions**
+## **Proposed Solution**
 
 In this Neural Network project we are seeking to create a model that will predict the overlap of M1 macrophage with a tumor region. 
 
@@ -65,6 +65,9 @@ g. Deff membrane – Output
 
 
 ## **Milestones**
+
+The Milestones will be updated periodically as the tasks are divided to be more individualized 
+
 
 <img width="397" alt="Screenshot 2024-03-13 at 3 22 47 PM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/8c70dec4-7c84-4f5d-92a1-bc8a90de2490">
 
