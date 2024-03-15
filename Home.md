@@ -55,7 +55,7 @@ g. Deff membrane – Output
 *** Dr. Kekenes-Huskey will send us the column descriptions. 
 
  
-1. Once the dataset is preprocessed, the dataset will be split into 80% training and 20% testing. 
+1. Next, the dataset will be split into 80% training and 20% testing using scikit-learn package. 
 
 2. Following the split, the model will be trained using a neural network (multi-layer perceptron neural network) to predict the M1 tumor overlap using scikit - learn and tensor flow packages. 
 
@@ -64,7 +64,6 @@ g. Deff membrane – Output
 4. Next, once we have the best hyper-parameters, we will test the model using those parameters in the 20% held-out set. 
 
 5. To evaluate the results of the model, we will calculate F1 scores and see how well the model performs in predicting the M1 tumor overlap. 
-
 
 ## **Milestones**
 
@@ -76,5 +75,6 @@ The Milestones will be updated periodically as the tasks are divided to be more 
 <img width="834" alt="Screenshot 2024-03-15 at 4 55 22 PM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/a41b776c-f3c2-42ff-b8bd-d04dbd9dc2a0">
 
 *** April 24th - Present if did not present on the 22nd 
+The wiki will be updated periodically as we progress through the project
 
 
