@@ -75,6 +75,7 @@ The Milestones will be updated periodically as the tasks are divided to be more 
 <img width="834" alt="Screenshot 2024-03-15 at 4 55 22 PM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/a41b776c-f3c2-42ff-b8bd-d04dbd9dc2a0">
 
 *** April 24th - Present if did not present on the 22nd 
+
 The wiki will be updated periodically as we progress through the project
 
 
