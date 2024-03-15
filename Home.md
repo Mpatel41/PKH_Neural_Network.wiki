@@ -12,7 +12,9 @@ Macrophages exhibit two polar states: M1 type and M2 type macrophages. M1 type m
 Previous work has used machine learning to model macrophage processes to define M1 and M2 polarization states, but there are few available tools that address the efficacy of repolarization. This project aims to develop a machine learning model to predict the overlap of inflammatory macrophages with a tumor region.
 
 Sources: 
+
 Van Dalen, Floris J., Van Stevendaal MH, Fennemann FL, Verdoes M, Ilina O. Molecular Repolarisation of Tumour-Associated Macrophages. Molecules. 24.1 (2018):9 
+
 Pan Yuen, Yu Y, Wang X, Zhang T. Tumor-associated macrophages in tumor immunity. Frontiers in Immunology. 11 (2020): 583084.
 
 ## **Context**
