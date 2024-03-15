@@ -12,21 +12,21 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7751482/#:~:text=Tumor%2Dassociated
 
 ## **Context**
 
-We want to know how well an MEV can ‘localize’ repolarized macrophages to a tumor region by looking at the data. A machine learning model could be used to predict overlap of macrophages in tumor regions. This project is meant to create that machine learning model in python to be used to analyze the data and determine the effectiveness of MEV.
+We have data from the PKH lab that can be used to run stimulations to see how well MEV's can localize repolarized macrophages to a tumor region. We can run data stimulation in which we take the large amount of data and use to it to mimic real world scenarios. However, data stimulation is very costly and so, we would like to create an approach that is budget friendly. This can be done through a machine learning approach to predict the overlap of macrophages in the tumor region. This project is meant to create a machine learning model in python to be used to analyze the data and determine the effectiveness of MEV by training and testing a sample dataset.
 
 
 ## **Goals**
 
 - Incorporate machine learning techniques to predict the overlap of inflammatory macrophages (M1) with a tumor region.
 - Divide data using training and test sets
-- Provide code or Jupyter notebook for the machine learning techniques used. 
-- Document data and steps used.
-- Use these input features from the data: MEV Placement, size, tumor placement, size, macrophage migration rates, etc.
+- Provide code or Jupyter notebook and documentation for the machine learning techniques used. 
+- Build a wrapper script to run code efficiently 
 
 
 ## **Non - Goals**
 
-- Don’t worry about the first two columns of the diffusion_example_2d file
+- Don’t worry about the first two columns of the diffusion_example_2d file (id, job_id)
+- No need to preprocess the data  
 
 ## **Proposed Solution**
 
@@ -34,9 +34,9 @@ In this Neural Network project we are seeking to create a model that will predic
 
 <img width="397" alt="Screenshot 2024-03-13 at 3 22 05 PM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/208c10e1-f0e7-4195-a958-8d46c8d64ed7">
  
-Following the flowchart chart for this project, we will first decide on the input features of the dataset to be used in the model and preprocess data if required. The Dataset contains features as indicated below. The input feature will be Minsep with the output being Deff membrane. 
+Following the flowchart chart for this project, we will first decide on the input features of the dataset to be used in the model and preprocess data if required. The Dataset contains features as indicated below. The input feature will be Incrad, Minsep, Crowder Potential, Phi lot, and Phi Membrane with the output being Deff membrane. 
  
-MEV Dataset Features 
+MEV Dataset Features***
 
 a. Job Id – Index Number for each Sample (not included in input features) 
 
@@ -52,12 +52,14 @@ f. Phi membrane -???
 
 g. Deff membrane – Output
 
+*** Dr. Kekenes-Huskey will send us the column descriptions. 
+
  
 1. Once the dataset is preprocessed, the dataset will be split into 80% training and 20% testing. 
 
 2. Following the split, the model will be trained using a neural network (multi-layer perceptron neural network) to predict the M1 tumor overlap using scikit - learn and tensor flow packages. 
 
-3. Once the model is trained, we will perform k-fold cross validation to select parameters that result in the best predictive performance. Hyperparameters that will be tested will be the number of layers and learning rate using the grid search method. The tested values used for learning rate will be (0.1,0.01,0.001) and the number of layers will vary from 1-4. 
+3. Once the model is trained, we will perform k-fold cross validation to select parameters that result in the best predictive performance. Hyperparameters that will be tested will be the number of layers and learning rate using the grid search method. The tested values used for learning rate will be (0.1,0.01,0.001) and the number of layers will vary from 1-4. The hyper parameters may vary and will be updated. 
 
 4. Next, once we have the best hyper-parameters, we will test the model using those parameters in the 20% held-out set. 
 
@@ -69,5 +71,10 @@ g. Deff membrane – Output
 The Milestones will be updated periodically as the tasks are divided to be more individualized 
 
 
-<img width="397" alt="Screenshot 2024-03-13 at 3 22 47 PM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/8c70dec4-7c84-4f5d-92a1-bc8a90de2490">
+<img width="830" alt="Screenshot 2024-03-15 at 4 54 49 PM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/aa4db82e-32c7-4f9e-be9e-4336c35328a1">
+
+<img width="834" alt="Screenshot 2024-03-15 at 4 55 22 PM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/a41b776c-f3c2-42ff-b8bd-d04dbd9dc2a0">
+
+*** April 24th - Present if did not present on the 22nd 
+
 
