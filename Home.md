@@ -9,10 +9,11 @@ The tumor microenvironment (TME) plays an important role in tumor development an
 
 Macrophages exhibit two polar states: M1 type and M2 type macrophages. M1 type macrophages can attract and activate immune cells, while M2 type can remove debris, help with injury repair, and promote angiogenesis and tumorigenesis. These M2 types are anti-inflammatory macrophages that support tumor development through the expression of cytokines that stimulate tumor cell proliferation and prevent an effective immune response against tumors. Most TAMs promote tumorigenesis, but treating M2 anti-inflammatory macrophages with vesicles derived from M1 types (macrophage engineered vesicles, MEV) could ‘re-polarize’ resident macrophages towards inflammatory phenotypes. Thus, targeting TAMs to re-polarize to M1 type may be an effective cancer treatment strategy that promotes tumor immunosuppression. However, such treatments rely on the ability of an MEV to localize repolarized macrophages to a tumor region.
 
-Previous work has used machine learning to model macrophage processes to define M1 and M2 polarization states, but there are few available tools that address the efficacy of repolarization. Current simulations to predict MEV success are costly and time-intensive. This project aims to develop a machine learning model to predict the overlap of inflammatory macrophages with a tumor region, allowing users to forgo expensive simulations while effectively predicting outcomes.
+Previous work has used machine learning to model macrophage processes to define M1 and M2 polarization states, but there are few available tools that address the efficacy of repolarization. This project aims to develop a machine learning model to predict the overlap of inflammatory macrophages with a tumor region.
 
-Sources: https://www.mdpi.com/1420-3049/24/1/9
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7751482/#:~:text=Tumor%2Dassociated%20macrophages%20(TAMs)%20are%20macrophages%20that%20participate%20in,and%20drug%20resistance%20(5).
+Sources: 
+Van Dalen, Floris J., Van Stevendaal MH, Fennemann FL, Verdoes M, Ilina O. Molecular Repolarisation of Tumour-Associated Macrophages. Molecules. 24.1 (2018):9
+Pan Yuen, Yu Y, Wang X, Zhang T. Tumor-associated macrophages in tumor immunity. Frontiers in Immunology. 11 (2020): 583084.
 
 ## **Context**
 
