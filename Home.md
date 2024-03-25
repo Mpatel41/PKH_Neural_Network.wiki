@@ -39,7 +39,9 @@ We have data from the PKH lab that can be used to run stimulations to see how we
 
 In this Neural Network project we are seeking to create a model that will predict the overlap of M1 macrophage with a tumor region. 
 
-<img width="397" alt="Screenshot 2024-03-13 at 3 22 05 PM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/208c10e1-f0e7-4195-a958-8d46c8d64ed7">
+<img width="842" alt="Screenshot 2024-03-25 at 11 53 45 AM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/670877ae-d347-48af-8e70-ff48051110d6">
+
+
  
 Following the flowchart chart for this project, we will first decide on the input features of the dataset to be used in the model and preprocess data if required. The Dataset contains features as indicated below. The input feature will be Incrad, Minsep, Crowder Potential, Phi lot, and Phi Membrane with the output being Deff membrane. 
  
@@ -57,14 +59,12 @@ e. Phi lot -???
 
 f. Phi membrane -???
 
-g. Deff membrane – Output
-
-*** Dr. Kekenes-Huskey will send us the column descriptions. 
+g. Deff membrane – Effective Diffusion constant which refers to how mobile macrophage cells are in our model. It is roughly proportional to the rate of infiltration of the immune cells into a tumor region.
 
  
 1. Next, the dataset will be split into 80% training and 20% testing using scikit-learn package. 
 
-2. Following the split, the model will be trained using a neural network (multi-layer perceptron neural network) to predict the M1 tumor overlap using scikit - learn and tensor flow packages. 
+2. Following the split, the model will be trained using a neural network (multi-layer perceptron neural network), and SVM model to predict the M1 tumor overlap using scikit - learn and tensor flow packages. 
 
 3. Once the model is trained, we will perform k-fold cross validation to select parameters that result in the best predictive performance. Hyperparameters that will be tested will be the number of layers and learning rate using the grid search method. The tested values used for learning rate will be (0.1,0.01,0.001) and the number of layers will vary from 1-4. The hyper parameters may vary and will be updated. 
 
@@ -77,11 +77,11 @@ g. Deff membrane – Output
 The Milestones will be updated periodically as the tasks are divided to be more individualized 
 
 
-<img width="830" alt="Screenshot 2024-03-15 at 4 54 49 PM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/aa4db82e-32c7-4f9e-be9e-4336c35328a1">
+<img width="730" alt="Screenshot 2024-03-25 at 11 56 26 AM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/bfb525d2-08f7-49e3-9cde-e460d27223da">
 
-<img width="834" alt="Screenshot 2024-03-15 at 4 55 22 PM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/a41b776c-f3c2-42ff-b8bd-d04dbd9dc2a0">
+<img width="664" alt="Screenshot 2024-03-25 at 11 57 34 AM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/bc4afd6f-fa04-4eb2-b3c2-8c503eeee8a4">
 
-*** April 24th - Present if did not present on the 22nd 
+
 
 The wiki will be updated periodically as we progress through the project
 
