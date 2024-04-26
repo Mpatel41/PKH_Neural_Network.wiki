@@ -74,15 +74,15 @@ g. Deff membrane – Effective Diffusion constant which refers to how mobile mac
 
 ## **Milestones**
 
-The Milestones will be updated periodically as the tasks are divided to be more individualized 
+Milestones 
 
 
-<img width="730" alt="Screenshot 2024-03-25 at 11 56 26 AM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/bfb525d2-08f7-49e3-9cde-e460d27223da">
+| Week | Day | Notable Dates | Fiore | Kayla | Mansi | Tessa |
+| --- | --- | --- | --- | --- | --- | --- | 
+| Week 1 | March 13th | Design Doc Due | Milestones + PPT1 (Context) | Milestones + PPT1 (Dataset) | Milestones + PPT1 (Methods) | Milestones + PPT1 (Introduction) | 
+| Week 1 | March 18th | --- | Continue PPT | Continue PPT | Continue PPT | Continue PPT | 
+| Week 2 | March 20th | Group Presentation | Present + incorporate feedback to context | Present + incorporate feedback to goals/non-goals | Present + incorporate feedback to proposed solutions | Present + incorporate feedback to overview | 
 
-<img width="664" alt="Screenshot 2024-03-25 at 11 57 34 AM" src="https://github.com/Mpatel41/PKH_Neural_Network/assets/94924921/bc4afd6f-fa04-4eb2-b3c2-8c503eeee8a4">
 
-
-
-The wiki will be updated periodically as we progress through the project
 
 
